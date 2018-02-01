@@ -52,8 +52,8 @@ To run we use the command:
 
 You should see something like this:
 
-> (venv) $ flask run
->  * Serving Flask app "chat"
->  * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
+    (venv) $ flask run
+      * Serving Flask app "chat"
+      * Running on http://127.0.0.1:5000/ (Press CTRL+C to quit)
 
 If you go to the link your web app should be working
