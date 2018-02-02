@@ -30,3 +30,8 @@ It is implemented as follows:
             <h1>Hello, {{ value }}!</h1>
         </body>
     </html>
+
+## Template Inheritance 
+**Template inheritance** is a _Jinja2_ feature that allows you to build a base “skeleton” template that contains all the common elements of your site and defines blocks that child templates can override. It is good practice to define a base template called _base.html_ that includes a simple navigation bar and also the title logic. The template is written in file _app/templates/base.html_
+
+A special feature is used to create a _block_ control statement which is used to define the place where the derived templates can insert themselves. Blocks are given a unique name, which derived templates can reference when they provide their content. The _extends_ statement establishes the inheritance link between the two templates, so that _Jinja2_ knows that when it is asked to render _index.html_ it needs to embed it inside _base.html_. The two templates have matching _block_ statements with name _content_, and this is how _Jinja2_ knows how to combine the two templates into one. If there is a need to create additional pages for the application they can be created as derived templates from the same _base.html _template.
