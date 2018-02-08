@@ -65,3 +65,12 @@ If you have the debugger disabled or trust the users on your network, you can ma
 
     flask run --host=0.0.0.0
 This tells your operating system to listen on all public IPs.
+## Debug Mode
+
+The flask script is nice to start a local development server, but you would have to restart it manually after each change to your code. That is not very nice and Flask can do better. If you enable debug support the server will reload itself on code changes, and it will also provide you with a helpful debugger if things go wrong.
+
+To enable debug mode you can export the FLASK_DEBUG environment variable before running the server:
+
+    $ export FLASK_DEBUG=1
+    $ flask run
+
