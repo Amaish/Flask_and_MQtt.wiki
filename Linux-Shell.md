@@ -3,6 +3,7 @@ To remove any the linux-extra and linux-extra-image files, which are problematic
 For each package:
 
 `sudo mv /var/lib/dpkg/info/<PACKAGE-NAME>.* /tmp/`
+
 Then:
 
 `sudo apt-get autoremove && sudo apt-get autoclean`
