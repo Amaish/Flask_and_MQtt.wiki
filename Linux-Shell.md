@@ -6,6 +6,7 @@ For each package:
 Then:
 
 `sudo apt-get autoremove && sudo apt-get autoclean`
+
 Then install/update the latest linux image file
 
 `sudo apt-get install linux-generic`
