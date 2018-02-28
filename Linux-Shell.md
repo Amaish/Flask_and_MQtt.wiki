@@ -114,6 +114,8 @@ Install The program `inxi` by typing `sudo apt install inxi` then type `inxi -Fx
       Info:      Processes: 269 Uptime: 1:22 Memory: 3446.9/7851.0MB Init: systemd runlevel: 5 Gcc sys: 7.2.0
                  Client: Shell (bash 4.4.121) inxi: 2.3.37 
 
+Then type in `dpkg -l | grep linux-image-.*-generic` to get the audio kernel. Then type in `sudo apt-get install --reinstall linux-image-extra-4.13.0-36-generic` to reinstall the kernel. Replace `linux-image-extra-4.13.0-36-generic` with your specific kernel
+
 
 
 
