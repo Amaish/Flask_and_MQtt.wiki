@@ -53,7 +53,7 @@ replace `/var/lib/apt/lists/www.ftp.saix.net_DB_mariadb_repo_10.1_ubuntu_dists_x
 
 ## Hardware issues Drivers
 
-Go to terminal Next type in `sudo apt install hwinfo` After its installed type in `hwinfo --sound` Find `Hardware Class:Sound` When you find it check if the driver is active Finally use `modprone` command in my computer is `modprobe snd_soc_skl` The `hwinfo --sound` should look like this:
+Go to terminal Next type in `sudo apt install hwinfo` After its installed type in `hwinfo --sound` Find `Hardware Class:Sound` When you find it check if the driver is active Finally use `modprone` command in my computer is `modprobe snd_hda_intel` The `hwinfo --sound` should look like this:
 
       07: PCI 1f.3: 0403 Audio device                                 
         [Created at pci.378]
