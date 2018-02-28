@@ -51,4 +51,35 @@ replace `/var/lib/apt/lists/www.ftp.saix.net_DB_mariadb_repo_10.1_ubuntu_dists_x
 
 `sudo apt-get autoremove && sudo apt-get autoclean`
 
+## Hardware issues Drivers
+
+Go to terminal Next type in `sudo apt install hwinfo` After its installed type in `hwinfo --sound` Find `Hardware Class:Sound` When you find it check if the driver is active Finally use `modprone` command in my computer is `modprobe snd_soc_skl` The `hwinfo --sound` should look like this:
+
+      07: PCI 1f.3: 0403 Audio device                                 
+        [Created at pci.378]
+        Unique ID: nS1_.G2BhO_wGag4
+        SysFS ID: /devices/pci0000:00/0000:00:1f.3
+        SysFS BusID: 0000:00:1f.3
+        Hardware Class: sound
+        Model: "Intel Sunrise Point-LP HD Audio"
+        Vendor: pci 0x8086 "Intel Corporation"
+        Device: pci 0x9d70 "Sunrise Point-LP HD Audio"
+        SubVendor: pci 0x17aa "Lenovo"
+        SubDevice: pci 0x3818 
+        Revision: 0x21
+        Memory Range: 0xa3420000-0xa3423fff (rw,non-prefetchable)
+        Memory Range: 0xa3410000-0xa341ffff (rw,non-prefetchable)
+        IRQ: 16 (no events)
+        Module Alias: "pci:v00008086d00009D70sv000017AAsd00003818bc04sc03i00"
+        Driver Info #0:
+          Driver Status: snd_soc_skl is active
+          Driver Activation Cmd: "modprobe snd_soc_skl"
+        Driver Info #1:
+          Driver Status: snd_hda_intel is not active
+          Driver Activation Cmd: "modprobe snd_hda_intel"
+        Config Status: cfg=new, avail=yes, need=no, active=unknown
+
+
+
+
 
