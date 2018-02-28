@@ -79,6 +79,10 @@ Go to terminal Next type in `sudo apt install hwinfo` After its installed type i
           Driver Activation Cmd: "modprobe snd_hda_intel"
         Config Status: cfg=new, avail=yes, need=no, active=unknown
 
+If you get `modprobe: ERROR: could not insert 'snd_hda_intel': Unknown symbol in module, or unknown parameter (see dmesg)` 
+
+Try out the following `lspci -nnk | grep -i -A7 audio` followed by `lsmod | grep snd` followed by `dmesg | grep -iC 3 snd`
+
 
 
 
