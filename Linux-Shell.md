@@ -117,9 +117,3 @@ Install The program `inxi` by typing `sudo apt install inxi` then type `inxi -Fx
 Then type in `dpkg -l | grep linux-image-.*-generic` to get the audio kernel. Then type in `sudo apt-get install --reinstall linux-image-extra-4.13.0-*` to reinstall the kernel. Replace `linux-image-extra-4.13.0-*` with your specific kernel
 
 
-      sudo apt-get install --reinstall linux-image-extra-4.13.0-25-generic && sudo apt-get install --reinstall 
-      linux-image-extra-4.13.0-31-generic && sudo apt-get install --reinstall linux-image-extra-4.13.0-32- 
-      generic && sudo apt-get install --reinstall linux-image-extra-4.13.0-36-generic
-
-
-
