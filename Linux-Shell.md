@@ -1,4 +1,4 @@
-To remove any the linux-extra and linux-extra-image files, which are problematic and old.
+To remove any of the linux-extra and linux-extra-image files, which are problematic and old.
 
 For each package:
 
